@@ -171,9 +171,9 @@ class SPN_Notices {
 				$out[]  = [
 					'type'  => 'rating',
 					'icon'  => 'star',
-					'title' => sprintf( 'Nota %s na %s', number_format_i18n( (float) $src['average'], 1 ), $source ),
+					'title' => sprintf( 'Nota %s na loja', number_format_i18n( (float) $src['average'], 1 ), $source ),
 					'text'  => sprintf( '%s avaliações deste modelo', self::short_number( (int) $src['count'] ) ),
-					'meta'  => sprintf( 'Avaliações feitas na %s', $source ),
+					'meta'  => sprintf( 'Avaliações feitas na loja', $source ),
 				];
 			}
 		}

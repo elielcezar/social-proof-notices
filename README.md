@@ -10,7 +10,7 @@ Nada é inventado: cada aviso vem de pedidos, contadores, avaliações, datas de
 | --- | --- | --- |
 | Compras | "Maria, de Curitiba/PR · comprou Boné Trucker · há 2 horas" | Pedidos processando ou concluídos dos últimos X dias. Só o primeiro nome; cidade opcional. |
 | Interesse | "12 pessoas viram este produto hoje" / "3 pessoas colocaram no carrinho nos últimos 7 dias" | Contadores do próprio plugin, com mínimo configurável. |
-| Nota | "Nota 4,8 de 5 · 15 avaliações de clientes da loja" / "Nota 4,9 na Shopee · 12,3 mil avaliações deste modelo" | Avaliações da loja e, se o Importador Rápido de Produtos estiver ativo, a nota da origem, identificada. |
+| Nota | "Nota 4,8 de 5 · 15 avaliações de clientes da loja" / "Nota 4,9 · 12,3 mil avaliações deste modelo" | Avaliações da loja e, se o Importador Rápido de Produtos estiver ativo, a nota da origem, identificada. |
 | Urgência | "Promoção termina em 2 dias" / "Só restam 3 unidades" / "Frete grátis em compras acima de R$ 199" | Data de fim da promoção, estoque controlado e o método "Frete grátis" das zonas de entrega. |
 | Seus avisos | "Lançamento · coleção Trucker acabou de chegar" | Cadastrados na tela do plugin. |
 
